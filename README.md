@@ -1,5 +1,3 @@
-# ThreadForce Bakery — Concurrent Resource Simulation
-
 ## Overview
 
 ThreadForce Bakery is a multithreaded C simulation of an office bakery where
